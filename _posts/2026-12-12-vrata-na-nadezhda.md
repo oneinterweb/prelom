@@ -18,7 +18,7 @@ tags:
 comments: false
 header:
   image: "/assets/images/vrata-na-nadezhda-thumbnail.jpg"
-  teaser: "/assets/images/vrata-na-nadezhda-thumbnail.jpg"
+  teaser: "/assets/images/vrata-na-nadezhda-teaser.jpg"
 og_image: "/assets/images/vrata-na-nadezhda-thumbnail.jpg"
 ---
 
